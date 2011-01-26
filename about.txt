@@ -1,0 +1,3 @@
+Deletes various temp files for all users on remote PC's using Administrative shares.   Must be executed as Domain Administrator.
+
+Handles Win7 and XP.
